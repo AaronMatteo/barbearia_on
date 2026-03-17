@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS agendamentos_data_hora_profissional_unique ON public.agendamentos (data_hora, profissional);
